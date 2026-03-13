@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Residence | Toshkentdagi Premium Turar Joy Majmuasi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        .brand-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .gold-accent {
+            color: #D4AF37;
+        }
+
+        .bg-gold {
+            background-color: #D4AF37;
+        }
+
+        .border-gold {
+            border-color: #D4AF37;
+        }
+
+        .hero-overlay {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6));
+        }
+
+        .nav-link:hover {
+            color: #D4AF37;
+            transition: 0.3s;
+        }
+
+        .card-zoom:hover img {
+            transform: scale(1.1);
+            transition: 0.5s;
+        }
+
+        .card-zoom {
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-900">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold brand-font tracking-tighter">AMAN <span
+                            class="gold-accent">RESIDENCE</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-widest">
+                    <a href="#about" class="nav-link">Biz haqimizda</a>
+                    <a href="#afzalliklar" class="nav-link">Afzalliklar</a>
+                    <a href="#galereya" class="nav-link">Galereya</a>
+                    <a href="#kvartiralar" class="nav-link">Kvartiralar</a>
+                    <a href="#aloqa" class="nav-link">Bog‘lanish</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-gray-900"><i class="fa-solid fa-bars text-2xl"></i></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative h-screen flex items-center justify-center text-white overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1545324418-f1d3c5b53fe8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+            class="absolute inset-0 w-full h-full object-cover" alt="Modern Architecture">
+        <div class="absolute inset-0 hero-overlay"></div>
+
+        <div class="relative z-10 text-center px-4 max-w-4xl" data-aos="fade-up" data-aos-duration="1000">
+            <h1 class="text-5xl md:text-7xl mb-6">Aman Residence – Toshkentdagi zamonaviy yashash maskani</h1>
+            <p class="text-xl md:text-2xl mb-10 font-light opacity-90">Qulay joylashuv, zamonaviy arxitektura va yuqori
+                sifatli turar joy.</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#kvartiralar"
+                    class="bg-gold hover:bg-yellow-600 text-white px-8 py-4 rounded-sm transition duration-300 font-bold uppercase tracking-widest text-sm">Kvartiralarni
+                    ko‘rish</a>
+                <a href="#aloqa"
+                    class="bg-transparent border border-white hover:bg-white hover:text-black text-white px-8 py-4 rounded-sm transition duration-300 font-bold uppercase tracking-widest text-sm">Bog‘lanish</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BIZ HAQIMIZDA -->
+    <section id="about" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <img src="https://avatars.mds.yandex.net/get-altay/15437010/2a000001970b6488b032723053d1e4368287/orig"
+                        class="rounded-sm shadow-2xl" alt="Luxury Living">
+                </div>
+                <div data-aos="fade-left">
+                    <h2 class="text-4xl mb-6">Siz kutgan mukammal hayot</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Aman Residence - bu shunchaki uy emas, bu sizning muvaffaqiyatli hayotingiz ramzi. Biz
+                        Toshkentning qoq markazida eng zamonaviy texnologiyalar va dizayn asosida barpo etilgan premium
+                        turar joy majmuasini taqdim etamiz.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-8">
+                        Bizning maqsadimiz - har bir mijoz uchun maksimal darajada qulaylik, xavfsizlik va sokinlikni
+                        ta'minlashdir. Bizda har bir detal premium sifat bilan ishlangan.
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="text-4xl font-bold gold-accent">5.0</div>
+                        <div class="text-sm text-gray-500 uppercase tracking-widest">Google sharhlaridagi <br> eng
+                            yuqori baho</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AFZALLIKLAR -->
+    <section id="afzalliklar" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl mb-4">Nega aynan Aman Residence?</h2>
+                <div class="w-20 h-1 bg-gold mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Card 1 -->
+                <div class="text-center p-8 border border-gray-100 hover:shadow-xl transition duration-300"
+                    data-aos="zoom-in" data-aos-delay="100">
+                    <div
+                        class="w-16 h-16 bg-gray-900 text-white flex items-center justify-center mx-auto mb-6 rounded-full">
+                        <i class="fa-solid fa-building-shield text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Xavfsiz turar joy</h3>
+                    <p class="text-gray-500 text-sm">24/7 qo'riqlash tizimi va yopiq hudud siz va oilangiz xavfsizligi
+                        uchun.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="text-center p-8 border border-gray-100 hover:shadow-xl transition duration-300"
+                    data-aos="zoom-in" data-aos-delay="200">
+                    <div
+                        class="w-16 h-16 bg-gray-900 text-white flex items-center justify-center mx-auto mb-6 rounded-full">
+                        <i class="fa-solid fa-car text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Avtoturargoh</h3>
+                    <p class="text-gray-500 text-sm">Keng va xavfsiz yer osti avtoturargohi avtomobilingiz himoyasi
+                        uchun.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="text-center p-8 border border-gray-100 hover:shadow-xl transition duration-300"
+                    data-aos="zoom-in" data-aos-delay="300">
+                    <div
+                        class="w-16 h-16 bg-gray-900 text-white flex items-center justify-center mx-auto mb-6 rounded-full">
+                        <i class="fa-solid fa-leaf text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Oilaviy muhit</h3>
+                    <p class="text-gray-500 text-sm">Bolalar maydonchasi va yashil maydonlar dam olishingiz uchun.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALEREYA -->
+    <section id="galereya" class="py-24 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl text-center mb-16">Majmua ko'rinishi</h2>
+            <div class="grid md:grid-cols-4 gap-4">
+                <div class="md:col-span-2 md:row-span-2 card-zoom">
+                    <img src="https://instagram.ftas1-1.fna.fbcdn.net/v/t51.82787-15/639657770_17935115301173317_8118171030614388524_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ig_cache_key=MzgzNjcwMjUxNDUyMzk0MTc2OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTgwMC5zZHIuQzMifQ%3D%3D&_nc_ohc=nLAa6iJ5kYoQ7kNvwEfwZzo&_nc_oc=AdlZH_RQrh89bkdTXwlr2-DY6l4jjqu79oyPadUOd6uBc7c5epNBlDKFTNLp7BsAMTs&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.ftas1-1.fna&_nc_gid=9QczaqOT3pzbfiI_J3SDag&_nc_ss=8&oh=00_AfwjKC03oi13tV7fYBdhNTYqJ_ZEwpmAfLXpJweGJKR2AQ&oe=69B9716A"
+                        class="w-full h-full object-cover" alt="Exterior">
+                </div>
+                <div class="card-zoom h-64">
+                    <img src="https://instagram.ftas2-2.fna.fbcdn.net/v/t51.82787-15/608182597_17928761064173317_8212902954836759938_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&ig_cache_key=Mzc5ODE3ODQyOTY3ODcyNDA4NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTgwMC5zZHIuQzMifQ%3D%3D&_nc_ohc=MvykDJ61tkgQ7kNvwEXRypF&_nc_oc=Adn5uepe6TxTz6uruzEiG7TxwuBT7v5R0YbBp8OAKgJYKgMxAnbSv34aL6dtu1FdSmI&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.ftas2-2.fna&_nc_gid=SGgi1g5wSUS8IvQTW6xcsg&_nc_ss=8&oh=00_Afw1bf4aV2M4ol-sUZCsoHiIOnbZLuL1fIMRHIn4dj80Qg&oe=69B97BB3"
+                        class="w-full h-full object-cover" alt="Interior">
+                </div>
+                <div class="card-zoom h-64">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        class="w-full h-full object-cover" alt="Kitchen">
+                </div>
+                <div class="md:col-span-2 card-zoom h-64">
+                    <img src="https://instagram.ftas2-2.fna.fbcdn.net/v/t51.82787-15/637294746_17934593778173317_119749294952732844_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ig_cache_key=MzgzMzg0NTgxMzY0NzA0NTAwMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTgwMC5zZHIuQzMifQ%3D%3D&_nc_ohc=xMdZN2TPce0Q7kNvwE-Vn5u&_nc_oc=AdmEedFYvwkWaiNd_sH6LHgnCuXs602OxwsGk9XYhMVte6njOQA8L4WZcaH9eR5uN4M&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.ftas2-2.fna&_nc_gid=M_aqHIefoULb3mktRIc8qA&_nc_ss=8&oh=00_Afw8f12iU8G0CVJjSouj3u3nKU0vHni-B1zfG-xr3-4Rng&oe=69B996CB"
+                        class="w-full h-full object-cover" alt="Lobby">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KVARTIRALAR -->
+    <section id="kvartiralar" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl text-center mb-16">Mavjud Kvartiralar</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Plan 1 -->
+                <div class="border border-gray-200 overflow-hidden group shadow-sm hover:shadow-2xl transition"
+                    data-aos="fade-up">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+                            alt="2 xonali">
+                        <div class="absolute top-4 right-4 bg-gold text-white px-3 py-1 text-sm font-bold">Yangi</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-4">2 xonali – Comfort</h3>
+                        <div class="flex justify-between text-sm text-gray-600 mb-6 border-b pb-4">
+                            <span><i class="fa-solid fa-expand mr-2 gold-accent"></i> 65 m²</span>
+                            <span><i class="fa-solid fa-layer-group mr-2 gold-accent"></i> 4-qavat</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gold-accent">Kelishilgan narxda</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Plan 2 -->
+                <div class="border border-gray-200 overflow-hidden group shadow-sm hover:shadow-2xl transition"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+                            alt="3 xonali">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-4">3 xonali – Family Plus</h3>
+                        <div class="flex justify-between text-sm text-gray-600 mb-6 border-b pb-4">
+                            <span><i class="fa-solid fa-expand mr-2 gold-accent"></i> 98 m²</span>
+                            <span><i class="fa-solid fa-layer-group mr-2 gold-accent"></i> 8-qavat</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gold-accent">Kelishilgan narxda</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Plan 3 -->
+                <div class="border border-gray-200 overflow-hidden group shadow-sm hover:shadow-2xl transition"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6199f7e096?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-500"
+                            alt="Penthouse">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-4">Penthouse – Luxury</h3>
+                        <div class="flex justify-between text-sm text-gray-600 mb-6 border-b pb-4">
+                            <span><i class="fa-solid fa-expand mr-2 gold-accent"></i> 156 m²</span>
+                            <span><i class="fa-solid fa-layer-group mr-2 gold-accent"></i> 12-qavat</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold gold-accent">Kelishilgan narxda</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOYLASHUV -->
+    <section id="map" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl mb-12">Manzilimiz</h2>
+            <p class="mb-8 text-gray-600"><i class="fa-solid fa-location-dot gold-accent mr-2"></i> 75CH+XH3, Toshkent,
+                O‘zbekiston</p>
+            <div
+                class="w-full h-96 rounded-sm shadow-lg overflow-hidden grayscale hover:grayscale-0 transition duration-700">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d11984.1481105943!2d69.2401!3d41.3111!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDHCsDE4JzQwLjAiTiA2OcKwMTQnMjQuNCJF!5e0!3m2!1suz!2s!4v1700000000000!5m2!1suz!2s"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOG'LANISH -->
+    <section id="aloqa" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div data-aos="fade-right">
+                    <h2 class="text-4xl mb-6">Konsultatsiya oling</h2>
+                    <p class="text-gray-600 mb-8">Mutaxassislarimiz sizga eng mos kvartirani tanlashda yordam beradi.
+                        Ma'lumotlaringizni qoldiring va biz siz bilan tez orada bog'lanamiz.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <i class="fa-solid fa-clock gold-accent w-6"></i>
+                            <span>Har kuni: 09:00 – 20:00 gacha</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fa-solid fa-phone gold-accent w-6"></i>
+                            <span>+998 (90) 123-45-67</span>
+                        </div>
+                        <div class="flex items-center gap-4 text-yellow-500">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="text-black font-bold ml-2">5.0 baho</span>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left" class="bg-gray-50 p-8 rounded-sm">
+                    <form action="#" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-bold uppercase mb-2">Ismingiz</label>
+                            <input type="text"
+                                class="w-full p-4 border border-gray-200 focus:border-gold outline-none transition"
+                                placeholder="Ali Valiyev">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold uppercase mb-2">Telefon raqamingiz</label>
+                            <input type="tel"
+                                class="w-full p-4 border border-gray-200 focus:border-gold outline-none transition"
+                                placeholder="+998 90 123 45 67">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold uppercase mb-2">Xabar</label>
+                            <textarea rows="4"
+                                class="w-full p-4 border border-gray-200 focus:border-gold outline-none transition"
+                                placeholder="Savollaringizni yozib qoldiring..."></textarea>
+                        </div>
+                        <button
+                            class="w-full bg-gray-900 text-white py-4 font-bold uppercase tracking-widest hover:bg-gold transition duration-300">Yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-16 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-12">
+                <div class="mb-8 md:mb-0">
+                    <span class="text-3xl font-bold brand-font tracking-tighter">AMAN <span
+                            class="gold-accent">RESIDENCE</span></span>
+                </div>
+                <div class="flex space-x-6 text-xl">
+                    <a href="#" class="hover:text-gold transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="hover:text-gold transition"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" class="hover:text-gold transition"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2024-2026 Aman Residence. Barcha huquqlar himoyalangan. Toshkent, O'zbekiston.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
